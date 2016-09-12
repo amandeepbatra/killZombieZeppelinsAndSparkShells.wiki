@@ -1,7 +1,7 @@
 # Problem Statement: 
 
 * We have a long running EMR 4.2 cluster on which we run Spark jobs. 
-* We observed that the EMR Master memory usage exceeded 85% threshold.  
+* We observed that the EMR Master memory usage exceeded 85% threshold which is a risk as Master is SPF.  
 * Also on Hadoop Web UI, the yarn queues did not showed 100% cluster utilisation but we were unable to schedule more jobs. 
 
 # RCA: 
