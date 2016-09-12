@@ -30,7 +30,7 @@
 * zeppelin.txt: Currently running Zeppelins 
 * killZombies.2016_09_12.log: 
 
-`
+<pre>
 ########## Start Thu Sep  8 06:30:01 UTC 2016 ###########
 ########## Spark Shell Processing ###########
 Spark shell not found so killing pid=5502 name=abc memory(KB)=2053520
@@ -39,4 +39,4 @@ Spark shell found pid=6196 name=validation-set memory(KB)=3370564
 Zeppelin not found so killing pid=5741 memory(KB)=2247636 cid=52610
 Zeppelin found pid=9785 name=amandeep-Zeppelin memory(KB)=1660872 cid=33721
 ########## End ###########  
-`
+</pre>
